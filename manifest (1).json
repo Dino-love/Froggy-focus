@@ -1,0 +1,24 @@
+{
+  "name": "Froggy Focus \u2014 Cute Productivity & Rewards",
+  "short_name": "Froggy Focus",
+  "start_url": "/Froggy-focus/index.html",
+  "scope": "/Froggy-focus/",
+  "display": "standalone",
+  "background_color": "#f6f2ff",
+  "theme_color": "#c4b5fd",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/Froggy-focus/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/Froggy-focus/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
